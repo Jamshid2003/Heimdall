@@ -4,11 +4,7 @@ Heimdall is a cross-platform open-source tool suite used to flash firmware (aka 
 
 ## Supported Platforms
 
-Officially, AMD64/x86-64 (64-bit) or x86 (32-bit) computers running:
 
- * Linux
- * macOS
- * Windows (XP, Vista, 7 etc.)
 
 However, several third-parties have reported success running Heimdall on ARM chipsets
 (in particular Raspberry Pi), as well as additional operating systems such as FreeBSD.
